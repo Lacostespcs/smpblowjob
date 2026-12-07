@@ -1,0 +1,56 @@
+{
+  "paper.jar": [
+    "26.3 build 273 stable",
+    "https://fill-data.papermc.io/v1/objects/2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364/paper-26.3-273.jar",
+    "sha256",
+    "2279e4e07120679c8847eee24565b37494b8189b7fd9f33767a3757f2f041364"
+  ],
+  "plugins/EssentialsX.jar": [
+    "2.22.0",
+    "https://github.com/EssentialsX/Essentials/releases/download/2.22.0/EssentialsX-2.22.0.jar",
+    "sha256",
+    "bda4685105977fca2e209820a9f0ad24275bd103390a03236f38e59bfdac58e6"
+  ],
+  "plugins/Geyser-Spigot.jar": [
+    "2.12.1 build 1321",
+    "https://download.geysermc.org/v2/projects/geyser/versions/2.12.1/builds/1321/downloads/spigot",
+    "sha256",
+    "9d8ac8dee2bbf20b4d49a0d469df590f8bad1c9e36e1c0bc29c2c01dd4bb8fe9"
+  ],
+  "plugins/floodgate-spigot.jar": [
+    "2.2.5 build 141",
+    "https://download.geysermc.org/v2/projects/floodgate/versions/2.2.5/builds/141/downloads/spigot",
+    "sha256",
+    "21570aff9ce17d6983928e8552777760e1ede5050026b04c686b0ae112e6fd7e"
+  ],
+  "plugins/EconomyShopGUI.jar": [
+    "7.3.4",
+    "https://cdn.modrinth.com/data/khsXZqla/versions/vMyzN3k4/EconomyShopGUI-7.3.4.jar",
+    "sha512",
+    "5c09b6a9f03b6fcfb1682af329722fb1f3f3503ff1cd7efb8dc9dbc21e0113fbb11d419d79300a3b61a37409a27c9f4fe898ed37527934a349d488a7e06bb0f0"
+  ],
+  "plugins/VaultUnlocked.jar": [
+    "2.20.3",
+    "https://cdn.modrinth.com/data/ayRaM8J7/versions/qZgRzoYs/VaultUnlocked-2.20.3.jar",
+    "sha512",
+    "0eedea1591459e7e327315b43afa834a173c8c2ae31b3b235586d31963df29a4a6c0ef4b8f3fdc746e15afd47ee50c1ff93584543b5c2ef7c2a80135dba1136a"
+  ],
+  "plugins/WorldEdit.jar": [
+    "7.4.6",
+    "https://cdn.modrinth.com/data/1u6JkXh5/versions/YFnqiUlL/worldedit-bukkit-7.4.6.jar",
+    "sha512",
+    "1fe3975132857093f971fed9efc601299bfa76fa7885f52a542fee41e7a0165ca9cb3cbcf5ae244474887d774d650b0db6f8f79aa80f98b245dea44f1c1b4152"
+  ],
+  "plugins/WorldGuard.jar": [
+    "7.0.21",
+    "https://cdn.modrinth.com/data/DKY9btbd/versions/fiHLM6oY/worldguard-bukkit-7.0.21.jar",
+    "sha512",
+    "4253b97627f93ea007d91e977c15f5f4a3219865589083fa3b523d8b15a2cfe26d71076c8eb98c0122e7fde618ad3fc44cb986dbd40a222f09678b91a98245c2"
+  ],
+  "plugins/CommandTimer.jar": [
+    "8.20.0",
+    "https://cdn.modrinth.com/data/UQTtLW4O/versions/U9BYQ66Y/commandtimer-java8%20%284%29.jar",
+    "sha512",
+    "80fce3e5da4d74f1a2208f94dbe4b18ffad1cda3db9f71c71df18dda2ab5771474e877192a5d6e3d46e6ddae1ff248288452e93ec5c0541c66113083b9392c39"
+  ]
+}

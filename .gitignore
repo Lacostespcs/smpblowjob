@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.jar
+*.zip
+*.tar.gz
+__pycache__/
+server/
+*.pem
+*.key

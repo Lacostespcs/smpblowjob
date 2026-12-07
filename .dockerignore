@@ -1,0 +1,6 @@
+*
+!scripts/
+scripts/*
+!scripts/crafty.Dockerfile
+!scripts/start-paper.sh
+!scripts/configure-geyser.py
