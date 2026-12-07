@@ -1,0 +1,9 @@
+name: SmpPvp
+version: '1.0.0'
+main: smp.HourlyPvp
+api-version: '26.3'
+depend: [WorldGuard]
+softdepend: [CommandTimer]
+commands:
+  smppvpclock:
+    description: Verifica a fase do PvP e envia o aviso correspondente.
